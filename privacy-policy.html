@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Customer Notes (Chrome Extension)</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; margin: 24px; line-height: 1.55; max-width: 800px; }
+  h1 { font-size: 28px; margin: 0 0 12px; }
+  h2 { font-size: 18px; margin-top: 24px; }
+  code, pre { background: #f6f8fa; padding: 2px 6px; border-radius: 6px; }
+  .muted { color: #555; }
+  .box { border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; background: #fff; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+<p class="muted">Effective date: August 20, 2025</p>
+
+<div class="box">
+  <p><strong>Customer Notes</strong> is a Chrome extension that highlights user-provided names on webpages and can display a local toast with user-provided notes. This policy explains what data is handled and how.</p>
+</div>
+
+<h2>Summary</h2>
+<ul>
+  <li><strong>No data is collected or transmitted off your device.</strong></li>
+  <li>All settings and notes are stored locally using <code>chrome.storage.local</code>.</li>
+  <li>The extension scans <em>visible text</em> on pages to find your configured name substrings; scanning happens entirely on-device.</li>
+  <li>You can disable highlighting/toasts or ignore specific URLs in the Options page.</li>
+</ul>
+
+<h2>Data We Handle (Locally)</h2>
+<p>The extension may store the following information <em>on your device only</em>:</p>
+<ul>
+  <li>Customer name substrings you enter and the notes you associate with them.</li>
+  <li>Feature preferences (enable/disable highlighting or toast).</li>
+  <li>Highlight color, toast position, font size, dismissal mode, and duration.</li>
+  <li>“Ignore URL” substrings (pages where the extension should do nothing).</li>
+</ul>
+<p>This data is used solely to render highlights and/or a toast <em>locally</em> on pages you visit. It is never shared with us or any third party.</p>
+
+<h2>Page Content</h2>
+<p>To highlight configured names and show your notes, the extension reads visible text on the page in your browser. It <strong>does not</strong> read input/textarea fields, hidden elements, or scripts/styles, and it <strong>does not</strong> transmit page content off-device.</p>
+
+<h2>Data Sharing &amp; Selling</h2>
+<p>We do <strong>not</strong> share, sell, or transfer your data to any third party.</p>
+
+<h2>Retention &amp; Control</h2>
+<ul>
+  <li>You can add, edit, or delete customers, notes, and settings at any time in the Options page.</li>
+  <li>Uninstalling the extension removes all locally stored data.</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>storage</strong>: to save your settings and notes locally via <code>chrome.storage.local</code>.</li>
+  <li><strong>Host access (content script)</strong>: to read visible text and render highlights/toasts on pages you visit.
+    You can add “Ignore URL” substrings in Options to disable the extension on specific pages.</li>
+</ul>
+
+<h2>Security</h2>
+<p>The extension executes only packaged code (no remote code). There are no analytics, tracking scripts, or external servers.</p>
+
+<h2>Changes</h2>
+<p>We may update this policy to reflect improvements or legal requirements. Material changes will update the effective date above.</p>
+
+<h2>Contact</h2>
+<p>If you have questions about this policy, contact: <a href="mailto:your-email@example.com">your-email@example.com</a>.</p>
+
+</body>
+</html>
